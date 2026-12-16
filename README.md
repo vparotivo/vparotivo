@@ -1,6 +1,6 @@
 
 <a href="https://github.com/vparotivo">
-  <img src="https://i.pinimg.com/1200x/c3/62/cb/c362cb0e8235a5c48b89559fa1dab2ef.jpg" alt="Banner"  style="width:100%; height:auto"/>
+  <img src="https://i.pinimg.com/1200x/90/25/a2/9025a2c73b401a8ba0c00565e56b2b19.jpg" alt="Banner"  style="width:100%; height:auto"/>
 </a>
 <div align="center">
 
