@@ -39,14 +39,14 @@
     </td>
     <td valign="top" width="64%" style="border: none;">
       <h3 align="left">Who Am I?</h3>
-      <p align="justify">
-        I am a graduated <strong>Software Developer</strong> with a degree in <code>Systems Analysis and Development</code>, currently working as a <strong>freelancer</strong> while actively seeking an opportunity in the <strong>technology field</strong>. My professional journey is driven by <strong>continuous learning</strong>, <strong>practical experience</strong>, and a strong commitment to delivering <strong>complete and functional systems</strong> for real-world needs.
+<p align="justify">
+        I am a <strong>Systems Analysis and Development (ADS)</strong> student at UNICEPLAC, with a foundation in <code>Front-End</code> and a focus on <strong>cybersecurity</strong>, networking, and digital forensics. I like understanding how things work behind the screen, testing things in practice, and keeping everything simple and well built.
       </p>
       <p align="justify">
-        Over time, I have developed <strong>solid experience</strong> across the <strong>web development ecosystem</strong>, with a strong passion for <code>Front-End Development</code>, where <strong>logic meets creativity and visual design</strong>. Alongside web technologies, I have expanded my skills into <strong>mobile development</strong>, focusing on building modern applications using <code>Android Studio</code> and <code>React Native</code>.
+        Between projects, studies, and a darker aesthetic, I keep learning at my own pace and building my repertoire in the field.
       </p>
       <p align="justify">
-        At the moment, I am working as a <strong>freelancer</strong>, developing <strong>complete systems</strong> for companies in my city, from <strong>planning and interface design</strong> to <strong>implementation and delivery</strong>. This hands-on experience has strengthened my <strong>problem-solving skills</strong>, <strong>technical versatility</strong>, and ability to understand <strong>business needs</strong>, while constantly pushing me to grow as a <strong>developer and professional</strong>.
+        I am also drawn to hands-on experimentation—whether exploring networks, putting together small projects, or sketching ideas off the screen. I value clarity, curiosity, and steady progress over rushing through things.
       </p>
     </td>
   </tr>
