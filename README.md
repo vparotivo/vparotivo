@@ -1,139 +1,59 @@
-
-<a href="https://github.com/vparotivo">
-  <img src="https://i.pinimg.com/1200x/90/25/a2/9025a2c73b401a8ba0c00565e56b2b19.jpg" alt="Banner"  style="width:100%; height:auto"/>
-</a>
+<!-- BANNER -->
 <div align="center">
-
-  <a href="https://api.github-star-counter.workers.dev/user/vparotivo">
-    <img width="120px" 
-        alt="Stars" 
-        title="Stars Profile" 
-        src="https://custom-icon-badges.herokuapp.com/badge/dynamic/json?logo=star&color=7AA2F7&labelColor=1A1B26&logoColor=ffffff&label=Stars&style=for-the-badge&query=%24.stars&url=https://api.github-star-counter.workers.dev/user/vparotivo" /> 
+  <a href="https://github.com/vparotivo">
+    <img src="https://i.pinimg.com/1200x/90/25/a2/9025a2c73b401a8ba0c00565e56b2b19.jpg" alt="Banner" width="100%" />
   </a>
+</div>
+
+<br>
+
+<!-- BADGES DO TOPO -->
+<div align="center">
   <a href="https://api.github-star-counter.workers.dev/user/vparotivo">
-    <img width="111px" 
-        alt="forks" 
-        title="Forks Repository" 
-        src="https://custom-icon-badges.demolab.com/github/forks/vparotivo/vparotivo?color=7AA2F7&logo=fork&style=for-the-badge&logoColor=white&labelColor=1A1B26" /> 
+    <img width="120px"
+         alt="Stars"
+         title="Stars Profile"
+         src="https://custom-icon-badges.herokuapp.com/badge/dynamic/json?logo=star&color=7AA2F7&labelColor=1A1B26&logoColor=ffffff&label=Stars&style=for-the-badge&query=%24.stars&url=https://api.github-star-counter.workers.dev/user/vparotivo" />
+  </a>
+  <a href="https://github.com/vparotivo?tab=repositories">
+    <img width="111px"
+         alt="Forks"
+         title="Forks Repository"
+         src="https://custom-icon-badges.demolab.com/github/forks/vparotivo/vparotivo?color=7AA2F7&logo=fork&style=for-the-badge&logoColor=white&labelColor=1A1B26" />
   </a>
   <a href="https://github.com/vparotivo?tab=followers">
-    <img width="150px" 
-        alt="Followers" 
-        title="Github Followers" 
-        src="https://custom-icon-badges.herokuapp.com/github/followers/vparotivo?color=7AA2F7&labelColor=1A1B26&style=for-the-badge&logo=person-add&label=Followers&logoColor=ffffff" />
+    <img width="150px"
+         alt="Followers"
+         title="Github Followers"
+         src="https://custom-icon-badges.herokuapp.com/github/followers/vparotivo?color=7AA2F7&labelColor=1A1B26&style=for-the-badge&logo=person-add&label=Followers&logoColor=ffffff" />
   </a>
 </div>
 
-</br>
+<br>
 
-<!-- Who am i? -->
-<div align="center">
-
-**Who Am I?**
-</div>
-
-<img src="./assets/giff.gif" align="right" width="250" />
-
-<div align="justify">
-
-[Cole aqui os seus 3 parágrafos de apresentação]
-
-</div>
-
-<br clear="both" />
-
-**Who Am I?**
-</div>
-
-<div align="justify">
-
-I am a graduated **Software Developer** with a degree in `Systems Analysis and Development`, currently working as a **freelancer** while actively seeking an opportunity in the **technology field**. My professional journey is driven by **continuous learning**, **practical experience**, and a strong commitment to delivering **complete and functional systems** for real-world needs.
-
-Over time, I have developed **solid experience** across the **web development ecosystem**, with a strong passion for `Front-End Development`, where **logic meets creativity and visual design**. Alongside web technologies, I have expanded my skills into **mobile development**, focusing on building modern applications using `Android Studio` and `React Native`.
-
-At the moment, I am working as a **freelancer**, developing **complete systems** for companies in my city, from **planning and interface design** to **implementation and delivery**. This hands-on experience has strengthened my **problem-solving skills**, **technical versatility**, and ability to understand **business needs**, while constantly pushing me to grow as a **developer and professional**.
-
-</div>
-
-</br>
-</br>
-
-<!-- badges -->
-<div align="center">
-  <strong>You can Click here</strong>
-  </br>
-
-  <!-- Pinterest -->
-  <a href="https://br.pinterest.com/Glauedson_/" target="_blank">
-    <img width="130px" 
-          src="https://img.shields.io/badge/Pinterest-FF0000?style=for-the-badge&logo=Pinterest&logoColor=white" 
-          alt="Pinterest"
-          title="My Pinterest"/>
-  </a>
-  <!-- Linkedin -->
-  <a href="https://www.linkedin.com/in/glauedson-carlos-89875b258/" target="_blank">
-    <img width="100px" 
-          src="https://img.shields.io/badge/Linkedin-FF0000?style=for-the-badge&logo=linkedin&logoColor=white" 
-          alt="Linkedin"
-          title="My Linkedin"/>
-  </a>
-  <!-- GMail  -->
-  <a href="https://mail.google.com/mail/?view=cm&to=glauedson.dev@gmail.com" target="_blank">
-    <img width="97px" 
-          src="https://img.shields.io/badge/Gmail-FF0000?style=for-the-badge&logo=gmail&logoColor=white" 
-          alt="E-mail"
-          title="My E-mail"/>
-  </a>
-
-</div>
-</br>
-
-
-<img src="./assets/icons/knife.png" width=106px align="right">
-
-> [!Caution]
->
-> Code is never finished, it only gets **better**.
->
-> What you see here is built with **practice**, **curiosity**, and **persistence**.
-
-</br>
-
-<!-- My contributions title -->
-<div align="center">
-<img src="./assets/images/Contributions.svg" width="50%">
-</br>
-</br>
-</div>
-
- [![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=glauedson&custom_title=My%20Contributions&hide_border=false&theme=high-contrast&border_color=FF1001&bg_color=transparent&radius=16&area_color=FF1001&area=true&point=ffffff&line=FF1001&days=10&text_color=ffffff&title_color=ffffff&include_all_commits=true&count_private=true)](https://github.com/caiquegomesdev/github-readme-activity-graph)
-
-
-<table align="center">
-  <tr>
-    <!-- Skills Left -->
-    <td valign="top" width="45%">
-      <img src="./assets/images/Stack.svg">
-      </br>
-      </br>
-      <img src="https://skillicons.dev/icons?i=html,css,js,ts,kotlin,cpp" /><br>
-      <img src="https://skillicons.dev/icons?i=react,electron,nodejs,express,tailwind,bootstrap" /><br>
-      <img src="https://skillicons.dev/icons?i=mysql,postgres,vite,spring,postman,git" /><br>
-      <img src="https://skillicons.dev/icons?i=supabase,github,figma,vercel,androidstudio,arduino" /><br>
+<!-- WHO AM I (SEM BORDAS) -->
+<table style="border: none; border-collapse: collapse;">
+  <tr style="border: none;">
+    <td align="center" valign="middle" width="36%" style="border: none; padding-right: 16px;">
+      <img src="./giff.gif" alt="GIF" width="100%" />
     </td>
-    <!---->
-    <td valign="top" width="55%">
-      <img src="https://github-readme-stats-rushis-projects-a131b45c.vercel.app/api/pin/?username=glauedson&repo=lembra-plus-note-app&theme=dark&bg_color=FF1001&title_color=e0fbfc&text_color=000000&hide_border=true&description_lines_count=7&icon_color=ffffff&cache_seconds=86400" />
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=Glauedson&theme=dark&background=0D0D0D&ring=FF0000&fire=FF0000&currStreakNum=FFFFFF&card_width=401&sideNums=FFFFFF&currStreakLabel=FF0000&sideLabels=FF0000&dates=FFFFFF)](https://git.io/streak-stats)
+    <td valign="top" width="64%" style="border: none;">
+      <h3 align="left">Who Am I?</h3>
+      <p align="justify">
+        I am a graduated <strong>Software Developer</strong> with a degree in <code>Systems Analysis and Development</code>, currently working as a <strong>freelancer</strong> while actively seeking an opportunity in the <strong>technology field</strong>. My professional journey is driven by <strong>continuous learning</strong>, <strong>practical experience</strong>, and a strong commitment to delivering <strong>complete and functional systems</strong> for real-world needs.
+      </p>
+      <p align="justify">
+        Over time, I have developed <strong>solid experience</strong> across the <strong>web development ecosystem</strong>, with a strong passion for <code>Front-End Development</code>, where <strong>logic meets creativity and visual design</strong>. Alongside web technologies, I have expanded my skills into <strong>mobile development</strong>, focusing on building modern applications using <code>Android Studio</code> and <code>React Native</code>.
+      </p>
+      <p align="justify">
+        At the moment, I am working as a <strong>freelancer</strong>, developing <strong>complete systems</strong> for companies in my city, from <strong>planning and interface design</strong> to <strong>implementation and delivery</strong>. This hands-on experience has strengthened my <strong>problem-solving skills</strong>, <strong>technical versatility</strong>, and ability to understand <strong>business needs</strong>, while constantly pushing me to grow as a <strong>developer and professional</strong>.
+      </p>
     </td>
   </tr>
 </table>
 
+<br>
 
-
-
-
-<!--
-<img src="https://steamcdn-a.akamaihd.net/steam/apps/1382330/extras/2-citynightmare.gif?t=1608034435">
--->
+<!-- REDES SOCIAIS (COM A MESMA PALETA DO TOPO) -->
+<div align="center">
+  <strong>
