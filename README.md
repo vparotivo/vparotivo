@@ -27,7 +27,7 @@
 </br>
 
 <!-- Who am i? -->
-<img src="assets/giff">
+<img src="assets/meu-gif.gif" width="300" alt="Descrição" />
 <div align="center">
 
 **Who Am I?**
