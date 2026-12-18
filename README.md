@@ -27,8 +27,20 @@
 </br>
 
 <!-- Who am i? -->
-<img src="assets/giff.gif"  />
 <div align="center">
+
+**Who Am I?**
+</div>
+
+<img src="./assets/giff.gif" align="right" width="250" />
+
+<div align="justify">
+
+[Cole aqui os seus 3 parágrafos de apresentação]
+
+</div>
+
+<br clear="both" />
 
 **Who Am I?**
 </div>
