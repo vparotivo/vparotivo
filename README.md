@@ -4,17 +4,17 @@
 </a>
 <div align="center">
 
-  <a href="https://api.github-star-counter.workers.dev/user/Glauedson">
+  <a href="https://api.github-star-counter.workers.dev/user/vparotivo">
     <img width="120px" 
         alt="Stars" 
         title="Stars Profile" 
         src="https://custom-icon-badges.herokuapp.com/badge/dynamic/json?logo=star&color=7AA2F7&labelColor=1A1B26&logoColor=ffffff&label=Stars&style=for-the-badge&query=%24.stars&url=https://api.github-star-counter.workers.dev/user/vparotivo" /> 
   </a>
-  <a href="https://api.github-star-counter.workers.dev/user/Glauedson">
+  <a href="https://api.github-star-counter.workers.dev/user/vparotivo">
     <img width="111px" 
         alt="forks" 
         title="Forks Repository" 
-        src="https://custom-icon-badges.demolab.com/github/forks/Glauedson/Glauedson?color=7AA2F7&logo=fork&style=for-the-badge&logoColor=white&labelColor=1A1B26" /> 
+        src="https://custom-icon-badges.demolab.com/github/forks/vparotivo/vparotivo?color=7AA2F7&logo=fork&style=for-the-badge&logoColor=white&labelColor=1A1B26" /> 
   </a>
   <a href="https://github.com/vparotivo?tab=followers">
     <img width="150px" 
