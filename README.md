@@ -62,3 +62,4 @@
 <!-- REDES SOCIAIS (COM A MESMA PALETA DO TOPO) -->
 <div align="center">
   <strong>
+<img src="https://skillicons.dev/icons?i=java,mysql,html,css,js,git,github,vscode,eclipse&theme=dark" />
